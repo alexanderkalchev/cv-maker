@@ -1,0 +1,25 @@
+form{
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 12px;
+}
+
+.form{
+    overflow-y: scroll;
+    scrollbar-width:thin;
+    scrollbar-color:white antiquewhite;
+    height: 100%;
+}
+
+form>div{
+    display: flex;
+    flex-direction: column;
+}
+
+input{
+    border:none;
+    font-size: 1.2rem;
+    padding: 2px 8px;
+}

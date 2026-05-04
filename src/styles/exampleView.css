@@ -1,0 +1,62 @@
+.cv-example{
+    border:1px solid black;
+    padding: 12px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    border-bottom:1px solid black;
+    padding-bottom:4px; 
+}
+
+.header h1{
+    font-weight: 500;
+}
+
+.header .under{
+    display:flex;
+    justify-content: flex-start;
+    font-size: 0.9rem;
+}
+
+.header .under>:not(:last-child){
+    border-right: 1px solid black;
+}
+
+.header .under>:not(:last-child):not(:first-child){
+    padding: 0px 6px;
+}
+
+.header .under>:first-child{
+    padding-right: 6px;
+}
+
+.header .under>:last-child{
+    padding-left: 6px;
+}
+
+.list-section>:not(:first-child){
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+}   
+
+.list-section li{
+    margin-left: 18px;
+}
+
+.list-section h3{
+    border-bottom: 2px solid black;
+    font-weight: 600;
+}
+
+.list-section .list-section-item>div{
+    display:flex;
+    justify-content: space-between;
+}
+
+.list-section .list-section-item>div:first-child h4{
+    font-weight: 600;
+}

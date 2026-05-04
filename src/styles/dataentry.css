@@ -1,0 +1,17 @@
+button{
+    background-color: rgb(255, 212, 156);
+    border:none;
+    border-collapse:collapse;
+    font-size: 1.1rem;
+    padding: 8px 24px;
+}
+
+.data-entry{
+    display:flex;
+    flex-direction: column;
+    height: calc(100vh - 16px);
+}
+
+.selected{
+    background-color: antiquewhite;
+}
